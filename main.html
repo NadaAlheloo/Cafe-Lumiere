@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Lumiére</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    
+    <!-- NAV BAR -->
+    <header class="hero">
+        <nav>
+            <div id="title-div">
+                <button id="sidebar-btn" onclick="toggleSidebar()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h2>Café Lumiére</h2>
+            </div>
+
+            <div id="links-div">
+                <a href="#">Home</a>
+                <a href="#about-us">Menu</a>
+                <a href="#contact-us">Contact</a>
+            </div>
+
+            <div>
+                <button>Login</button>
+            </div>
+        </nav>
+
+        <div class="hero-description">
+            <p>Welcome to Café Lumiére where every sip feels like home.</p>
+            <button>View Menu</button>
+        </div>
+
+    </header>
+    
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <p>User Name: unkown (login)</p>
+        <a href="">Home</a>
+        <a href="">Menu</a>
+        <a href="">Login</a>
+        <a href="">Settings</a>
+    </div>
+
+    <section class="middle-description" id="about-us">
+            <p>
+                At Café Lumiére, we believe coffee 
+                is more than just a drink, its
+                a moment to slow down, relax, 
+                and enjoy. We created a cozy space 
+                where great coffee, delicious treats, 
+                and warm conversations come together. 
+                Whether you're catching up with friends 
+                or enjoying a quiet moment alone, 
+                there's always a place for you here.
+            </p>
+    </section>
+
+    <!--MENU SECTION-->
+    <section class="menu-section" id="menu">
+        <div class="iced-coffe-div">
+            <img src="images/coldCoffeePic.png" alt="">
+            <p>Cold Drinks</p>
+            <a href="htmlPages/coldcoffeemenu.html">
+                <button>View</button>
+            </a>
+        </div>
+
+        <div class="hot-coffe-div">
+            <img src="images/hotCoffeePic.png" alt="">
+            <p>Hot Drinks</p>
+            <a href="htmlPages/hotcoffeemenu.html">
+                <button>View</button>
+            </a>
+        </div>
+
+        <div class="desserts-div">
+            <img src="images/dessertPic.png" alt="">
+            <p>Desserts</p>
+            <a href="htmlPages/dessertmenu.html">
+                <button>View</button>
+            </a>
+        </div>
+    </section>
+
+    <!--Contact-->
+    <section class="contact" id="contact-us">
+        <div class="address">
+            <p>Address</p>
+            <p>123 Coffee Street, Amman, Jordan</p>
+        </div>
+
+        <div class="phone">
+            <p>Phone</p>
+            <p>+962 77 123 4567</p>
+        </div>
+
+        <div class="email">
+            <p>Email</p>
+            <p>cafelumiere@gmail.com</p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
