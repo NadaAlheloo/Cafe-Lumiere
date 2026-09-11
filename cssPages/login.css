@@ -1,0 +1,34 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    background-color: #ede7e2;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+}
+.login-part{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    height: 250px;
+    margin: auto;
+    gap: 15px;
+    border: solid 3px #764820;
+    border-radius: 20px;
+    padding-top: 15px;
+}
+
+.login-part div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.login-part label {
+    width: 80px;
+    text-align: right;
+    margin-right: 5px;
+}
