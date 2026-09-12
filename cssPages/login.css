@@ -25,24 +25,24 @@ body{
     align-items: center;
     margin: auto;
 }
-.login-info, .signin-info div{
+.login-info div, .signin-info div{
     display: flex;
     align-items: center;
     text-align: left;
     margin-bottom: 15px;
 }
-.login-info, .signin-info div label{
+.login-info div label, .signin-info div label{
     width: 80px;
     margin-right: 5px;
 }
 .signin-info div label{
     width: 120px;
 }
-.login-part, .signin-part img{
+.login-part img, .signin-part img{
     width: 370px;
     display: block;
 }
-.login-part, .signin-part button{
+.login-part button, .signin-part button{
     width: 260px;
     padding: 10px 0 10px;
     background-color: #935e31;
