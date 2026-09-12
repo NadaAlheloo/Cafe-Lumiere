@@ -9,26 +9,47 @@ body{
     display: flex;
     justify-content: center;
 }
-.login-part{
+.login-part, .signin-part{
+    display: flex;
+    justify-content: space-between;
+    border: solid 2px #764820;
+    border-radius: 20px;
+    width: 750px;
+    margin: auto;
+    overflow: hidden;
+}
+.login-info, .signin-info{
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
-    width: 25%;
-    height: 250px;
     margin: auto;
-    gap: 15px;
-    border: solid 3px #764820;
-    border-radius: 20px;
-    padding-top: 15px;
 }
-
-.login-part div {
+.login-info, .signin-info div{
     display: flex;
     align-items: center;
-    gap: 5px;
+    text-align: left;
+    margin-bottom: 15px;
 }
-.login-part label {
+.login-info, .signin-info div label{
     width: 80px;
-    text-align: right;
     margin-right: 5px;
+}
+.signin-info div label{
+    width: 120px;
+}
+.login-part, .signin-part img{
+    width: 370px;
+    display: block;
+}
+.login-part, .signin-part button{
+    width: 260px;
+    padding: 10px 0 10px;
+    background-color: #935e31;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.signin-part button{
+    width: 300px;
 }
