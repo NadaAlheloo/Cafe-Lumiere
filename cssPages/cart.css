@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #fcf1e8;
+}
+
+.emptyparagraph-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.emptyparagraph-div p{
+    font-weight: bold;
+    font-size: 20px;
+    color: #764820;
+}
+.emptyparagraph-div p a{
+    color: #b07948;
+}

@@ -41,12 +41,23 @@ a:hover{
     cursor: pointer;
     text-decoration: underline;
 }
+.login-div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 .hero button{
     padding: 10px 30px;
     cursor: pointer;
     background-color: #f3e1d2;
     border: solid 2px #764820;
     border-radius: 18px;
+    margin-left: 5px;
+}
+.fa-cart-shopping{
+    color: #764820;
+    font-size: 20px;
+    cursor: pointer;
 }
 nav #sidebar-btn{
     font-size: 25px;
