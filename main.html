@@ -13,9 +13,6 @@
     <header class="hero">
         <nav>
             <div id="title-div">
-                <button id="sidebar-btn" onclick="toggleSidebar()">
-                    <i class="fa-solid fa-bars"></i>
-                </button>
                 <h2>Café Lumiére</h2>
             </div>
 
@@ -26,19 +23,25 @@
             </div>
 
             <div class="login-div">
+                <p id="username">
+
+                </p>
+
                 <a href="htmlPages/cartpage.html">
                     <i class="fa-solid fa-cart-shopping"></i>
                 </a>
                 
                 <a href="htmlPages/loginpage.html">
-                    <button>Login</button>
+                    <button id="log-btn">Login</button>
                 </a>
             </div>
         </nav>
 
         <div class="hero-description">
             <p>Welcome to Café Lumiére where every sip feels like home.</p>
-            <button>View Menu</button>
+            <a href="htmlPages/menupage.html">
+                <button>Menu</button>
+            </a>
         </div>
 
     </header>
@@ -72,7 +75,7 @@
         <div class="iced-coffe-div">
             <img src="images/coldCoffeePic.png" alt="">
             <p>Cold Drinks</p>
-            <a href="htmlPages/coldcoffeemenu.html">
+            <a href="htmlPages/menupage.html#cold-drinks">
                 <button>View</button>
             </a>
         </div>
@@ -80,7 +83,7 @@
         <div class="hot-coffe-div">
             <img src="images/hotCoffeePic.png" alt="">
             <p>Hot Drinks</p>
-            <a href="htmlPages/hotcoffeemenu.html">
+            <a href="htmlPages/menupage.html#hot-drinks">
                 <button>View</button>
             </a>
         </div>
@@ -88,7 +91,7 @@
         <div class="desserts-div">
             <img src="images/dessertPic.png" alt="">
             <p>Desserts</p>
-            <a href="htmlPages/dessertmenu.html">
+            <a href="htmlPages/menupage.html#desserts">
                 <button>View</button>
             </a>
         </div>
@@ -113,7 +116,6 @@
 
     </section>
 
-    <script src="/addbasketbtn.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
